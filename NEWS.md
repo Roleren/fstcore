@@ -1,9 +1,16 @@
 
+# fstcore 0.10.0.9007 (Roleren fork, 2026-12-10)
 
-# fstcore 0.10.0
+Merged upstream fstcore 0.10.0 (CRAN release branch). Upstream's replacements for the non-API calls
+`SET_S4_OBJECT` and `Rf_NonNullStringMatch` supersede the fork's equivalent fixes. Fork features (append-only
+column storage, segmented row appends, column replace, run-length integer columns, multi-range reads, parallel
+column reads) are unchanged.
+
+# fstcore 0.10.0 (2025-02-10)
 
 This release addresses build problems using the g++ 15 compiler where the <cstdint> header is reported missing.
-Also, the bundled LZ4 and ZSTD libraries have been updated to the latest versions.
+Also, the bundled LZ4 and ZSTD libraries have been updated to the latest versions and some API calls have been
+updated to accommodate more strict C API rules from CRAN.
 
 
 # fstcore 0.9.18 (2023-12-02)
